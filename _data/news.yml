@@ -79,6 +79,8 @@
 - date: "Nov. 2024"
   type: paper
   text: 'Our paper "Modeling and analysis of GEO satellite networks" has been published in <em>IEEE Transactions on Wireless Communications</em>.'
+  jci: 3.0
+  jci_year: 2022
 - date: "Oct. 2024"
   type: award
   text: '<strong>Prof. Dong-Hyun Jung</strong> was awarded the <strong>ICTC Best Paper Award</strong>.'
@@ -93,6 +95,8 @@
 - date: "Aug. 2022"
   type: paper
   text: 'Our paper "When satellites work as eavesdroppers" has been published in <em>IEEE Transactions on Information Forensics and Security</em>.'
+  jci: 4.7
+  jci_year: 2020
 - date: "Aug. 2022"
   type: paper
   text: 'Our paper "Performance analysis of DSSS- and CSS-based physical layer for IoT transmission over LEO satellites" has been published in <em>ETRI Journal</em>.'
