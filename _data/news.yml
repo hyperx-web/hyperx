@@ -14,6 +14,7 @@
   text: 'Our paper "Challenge-response authentication for LEO satellite channels: Exploiting orbit-specific uniqueness" has been accepted for publication in <em>IEEE Wireless Communications Magazine</em>.'
   jci: 0.8
   jci_year: 2025
+  metric: JCR
 - date: "Oct. 2026"
   type: award
   text: '<strong>Prof. Dong-Hyun Jung</strong> received the <strong>KICS Distinguished Service Award (한국통신학회 공로상)</strong>. Congratulations!'
