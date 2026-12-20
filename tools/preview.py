@@ -6,6 +6,7 @@ data={f[:-4]:yaml.safe_load(open(f'{src}/_data/{f}',encoding='utf-8')) for f in 
 site=dict(cfg,data=data,time=datetime.datetime.now())
 env=Environment(loader=FileSystemLoader(f'{src}/_includes'))
 env.add_filter('relative_url',lambda s:s)
+env.add_filter('slugify',lambda s:__import__('re').sub(r'[^a-z0-9]+','-',str(s).lower()).strip('-'))
 def fm(path):
     t=open(path,encoding='utf-8').read(); m=re.match(r'---\n(.*?)\n---\n(.*)',t,re.S); return yaml.safe_load(m.group(1)),m.group(2)
 layout=re.sub(r'{% include (\S+) %}',r'{% include "\1" %}',open(f'{src}/_layouts/default.html',encoding='utf-8').read())

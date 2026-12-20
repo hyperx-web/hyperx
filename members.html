@@ -10,7 +10,7 @@ eyebrow: Who's in HyperX?
   <div class="container">
     <div class="member-rows">
       {% for p in m.current %}
-      <article class="member-row reveal{% if p.role == 'Principal Investigator' %} is-pi{% endif %}">
+      <article id="{{ p.name | slugify }}" class="member-row reveal{% if p.role == 'Principal Investigator' %} is-pi{% endif %}">
         <div class="member-photo"><img src="{{ '/assets/img/members/' | append: p.photo | relative_url }}" alt="{{ p.name }}" loading="lazy"></div>
         <div class="member-info">
           <h3>{{ p.name }}</h3>
@@ -55,7 +55,7 @@ eyebrow: Who's in HyperX?
       {% endfor %}
     </div>
 
-    <div class="section-head reveal" style="margin-top:5rem">
+    <div id="alumni" class="section-head reveal" style="margin-top:5rem;scroll-margin-top:90px">
       <p class="eyebrow">Alumni</p>
       <h2>Former members</h2>
     </div>

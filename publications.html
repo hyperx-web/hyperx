@@ -25,8 +25,8 @@ eyebrow: Research Output
         {% for it in g.items %}
         <li class="pub-item">
           <p class="pub-title">{{ it.title }}</p>
-          {% assign authors = it.authors %}{% for n in site.data.members.pub_names %}{% assign tagged = '<span class="lab">' | append: n | append: '</span>' %}{% assign authors = authors | replace: n, tagged %}{% endfor %}
-          <p class="pub-authors">{{ authors | replace: "†</span>", "</span>†" }}</p>
+          {% assign authors = it.authors %}{% assign done = "|" %}{% for p in site.data.members.current %}{% assign pn = p.pub_names %}{% if p.role == 'Principal Investigator' %}{% assign pn = "D.-H. Jung|D. H. Jung|정동현" | split: "|" %}{% endif %}{% assign slug = p.name | slugify %}{% assign href = '/members/' | relative_url | append: '#' | append: slug %}{% for n in pn %}{% assign tagged = '<a class="lab" href="' | append: href | append: '">' | append: n | append: '</a>' %}{% assign authors = authors | replace: n, tagged %}{% assign done = done | append: n | append: "|" %}{% endfor %}{% endfor %}{% assign ahref = '/members/' | relative_url | append: '#alumni' %}{% for n in site.data.members.pub_names %}{% assign key = "|" | append: n | append: "|" %}{% unless done contains key %}{% assign tagged = '<a class="lab" href="' | append: ahref | append: '">' | append: n | append: '</a>' %}{% assign authors = authors | replace: n, tagged %}{% endunless %}{% endfor %}
+          <p class="pub-authors">{{ authors | replace: "†</a>", "</a>†" }}</p>
           <p class="pub-venue">{{ it.venue }}{% if it.award %} <span class="pub-award">🏆 {{ it.award }}</span>{% endif %}</p>
         </li>
         {% endfor %}

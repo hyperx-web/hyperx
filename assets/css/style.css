@@ -448,3 +448,6 @@ mark { background: rgba(76,201,240,.3); color: #fff; border-radius: 3px; }
 .recruit-cta { margin-top: 18px; }
 .join-action .join-link { display: block; margin-top: 10px; }
 @media (max-width: 600px) { .recruit-card { padding: 24px 20px; } }
+a.lab { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a.lab:hover { color: var(--accent); }
+.member-row { scroll-margin-top: 90px; }
