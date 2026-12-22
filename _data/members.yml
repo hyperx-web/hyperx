@@ -26,7 +26,8 @@ current:
     since: "2026.03."
     email: js010214@soongsil.ac.kr
     awards:
-      - { title: "Bronze Prize", event: "IEEE Seoul Section Student Paper Contest", date: "Dec. 2026" }
+      - { title: "Silver Prize", event: "IEEE Seoul Section Student Paper Contest (co-author)", date: "Dec. 2026" }
+      - { title: "Bronze Prize", event: "IEEE Seoul Section Student Paper Contest (presenter)", date: "Dec. 2026" }
     photo: ji-seok-lee.jpg
     interests: [Wireless Communications, Satellite Communications]
   - name: Sebin Uoo
@@ -34,6 +35,8 @@ current:
     role: Undergraduate Student
     since: "2026.06."
     email: sebiney1018@gmail.com
+    awards:
+      - { title: "Silver Prize", event: "IEEE Seoul Section Student Paper Contest (co-author)", date: "Dec. 2026" }
     photo: sebin-uoo.jpg
     interests: [Wireless Communications, Satellite Communications]
   - name: Junhyung Park
@@ -42,7 +45,7 @@ current:
     since: "2026.07."
     email: wnsgud020210@cau.ac.kr
     awards:
-      - { title: "Silver Prize", event: "IEEE Seoul Section Student Paper Contest", date: "Dec. 2026" }
+      - { title: "Silver Prize", event: "IEEE Seoul Section Student Paper Contest (presenter)", date: "Dec. 2026" }
     photo: junhyung-park.jpg
     interests: [6G Non-Terrestrial Networks, Signal Processing]
 
