@@ -48,6 +48,7 @@ eyebrow: Who's in HyperX?
               {% endfor %}
               {% if mine != "" %}<h4>{{ head }}</h4><ul>{{ mine }}</ul>{% endif %}
             {% endfor %}
+            {% if p.awards %}{% assign count = count | plus: 1 %}<h4>Awards</h4><ul>{% for a in p.awards %}<li><b>{{ a.title }}</b><span class="pub-venue">{{ a.event }}, {{ a.date }}</span></li>{% endfor %}</ul>{% endif %}
             {% if count == 0 %}<p class="muted">To be updated</p>{% endif %}
           {% endif %}
         </div>

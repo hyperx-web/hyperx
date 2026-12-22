@@ -42,6 +42,7 @@ Always answer the user in Korean.
     keep `†` only if the student is an equal-contribution author (then show † on all co-first authors).
   - Venue name bold but no accent colour.
   - Professor row shows profile + link, no publication list.
+  - Student awards: per-member `awards: [{title, event, date}]` in members.yml, shown as an "Awards" block after the publications.
 
 ## Lectures
 - Linear algebra tools (`lectures/linear-algebra/`): RREF, vector equation, solution set, determinant (auto-computes once every cell is filled, no button), eigen-calculator.html (exact rational eigenvalues/eigenvectors, surd/numeric fallback, eigenspace plot: 2×2 draggable x vs Ax, 3×3 rotatable 3-D, concept notes). Pages are standalone HTML sharing the determinant page head/logos. Every page has a "🎲 랜덤 행렬" button (keeps the current size; integer matrices with hand-friendly answers: RREF/solution-set/vector-equation from a random RREF scrambled by integer row ops, eigen = P D P⁻¹ with det P = 1).
