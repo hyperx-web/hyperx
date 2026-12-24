@@ -81,7 +81,7 @@ Always answer the user in Korean.
 - Keep **Enforce HTTPS** ON in repo Settings → Pages (user decided). Do not delete the `CNAME` file.
 
 ## HyperLinks (`/hyperlinks/`, knowledge base)
-- Jekyll collection `_hyperlinks/*.md` (permalink `/hyperlinks/:name/`, layout `_layouts/hyperlink.html` with author card, auto TOC from h2/h3, tags, cite line). Front matter: title, author (= members.yml name), summary, tags, updated. Math via kramdown `$$...$$` + MathJax (loaded when `page.math`). Index `hyperlinks.html` (search + tag filter); nav item last (right of Gallery); Members rows list the author's articles under "HyperLinks". Writing guide for students: `tools/HYPERLINKS.md`.
+- Jekyll collection `_hyperlinks/*.md` (permalink `/hyperlinks/:name/`, layout `_layouts/hyperlink.html` with author card, auto TOC from h2 only, tags, cite line). Front matter: title, author (= members.yml name), summary, tags, updated. Math via kramdown `$$...$$` + MathJax (loaded when `page.math`). Index `hyperlinks.html` (search + tag filter); nav item last (right of Gallery); Members rows list the author's articles under "HyperLinks". Writing guide for students: `tools/HYPERLINKS.md`.
 - Plan: lab repo is the single source; students' personal sites copy their own articles (GitHub Action sync) with `rel=canonical` to the lab page.
 - First article: OTFS by Ji-Seok Lee, based on his slides `03_미팅(개인)/2603_이지석/261224_NewWave_v3.pdf`.
 - Local preview (tools/preview.py) builds collections with python-markdown; display math must be `$$` on its own lines with blank lines around.

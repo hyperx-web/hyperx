@@ -29,7 +29,7 @@ layout: default
 <script>
 (function(){
   var body=document.querySelector('.hl-body'), ol=document.querySelector('.hl-toc ol');
-  var hs=body.querySelectorAll('h2, h3');
+  var hs=body.querySelectorAll('h2');
   if(!hs.length){document.querySelector('.hl-toc').style.display='none';return;}
   hs.forEach(function(h,i){
     if(!h.id) h.id='sec-'+(i+1);
