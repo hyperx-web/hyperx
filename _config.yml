@@ -19,8 +19,8 @@ nav:
   - { title: Publications, url: /publications/ }
   - { title: Projects, url: /projects/ }
   - { title: Lectures, url: /lectures/ }
-  - { title: HyperLinks, url: /hyperlinks/ }
   - { title: Gallery, url: /gallery/ }
+  - { title: HyperLinks, url: /hyperlinks/ }
 
 markdown: kramdown
 kramdown:
