@@ -85,3 +85,4 @@ Always answer the user in Korean.
 - Plan: lab repo is the single source; students' personal sites copy their own articles (GitHub Action sync) with `rel=canonical` to the lab page.
 - First article: OTFS by Ji-Seok Lee, based on his slides `03_미팅(개인)/2603_이지석/261224_NewWave_v3.pdf`.
 - Local preview (tools/preview.py) builds collections with python-markdown; display math must be `$$` on its own lines with blank lines around.
+- Equations: keep each display equation on one line if it fits the ~840px article column (split into aligned lines only when it would overflow); display math is centred.

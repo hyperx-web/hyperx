@@ -162,11 +162,7 @@ $$
 여기서 두 함수의 twisted convolution $$\natural$$은 다음과 같습니다.
 
 $$
-\begin{aligned}
-(h_2 \,\natural\, h_1)(\tau,\nu)
-= \iint\; & h_2(\tau',\nu')\, h_1(\tau-\tau',\,\nu-\nu') \\
-& \times e^{j2\pi\nu'(\tau-\tau')}\, d\tau'\, d\nu' .
-\end{aligned}
+(h_2 \,\natural\, h_1)(\tau,\nu) = \iint h_2(\tau',\nu')\, h_1(\tau-\tau',\nu-\nu')\, e^{j2\pi\nu'(\tau-\tau')}\, d\tau'\, d\nu'
 $$
 
 일반 2-D 합성곱에 위상 $$e^{j2\pi\nu'(\tau-\tau')}$$이 더해진 꼴이며,
@@ -183,20 +179,13 @@ $$
 **② 두 번째 채널 적용.** $$r=\Pi_{h_2}(u)$$에 ①을 대입하면, $$u(t-\tau_2)$$ 안의 시간이 $$t-\tau_2$$로 바뀌어
 
 $$
-\begin{aligned}
-r(t) = \iiiint\; & h_2(\tau_2,\nu_2)\, h_1(\tau_1,\nu_1) \\
-& \times e^{j2\pi\nu_2(t-\tau_2)}\, e^{j2\pi\nu_1(t-\tau_2-\tau_1)} \\
-& \times s(t-\tau_2-\tau_1)\; d\tau_1 d\nu_1 d\tau_2 d\nu_2 .
-\end{aligned}
+r(t) = \iiiint h_2(\tau_2,\nu_2)\, h_1(\tau_1,\nu_1)\, e^{j2\pi\nu_2(t-\tau_2)}\, e^{j2\pi\nu_1(t-\tau_2-\tau_1)}\, s(t-\tau_2-\tau_1)\; d\tau_1 d\nu_1 d\tau_2 d\nu_2
 $$
 
 **③ 변수 치환과 지수 정리.** $$\tau=\tau_1+\tau_2$$, $$\nu=\nu_1+\nu_2$$로 치환하면 지수는
 
 $$
-\begin{aligned}
-&\nu_2(t-\tau_2) + (\nu-\nu_2)(t-\tau) \\
-&\quad= \nu(t-\tau) + \nu_2(\tau-\tau_2)
-\end{aligned}
+\nu_2(t-\tau_2) + (\nu-\nu_2)(t-\tau) = \nu(t-\tau) + \nu_2(\tau-\tau_2)
 $$
 
 로 정리됩니다. 첫 항은 하나의 Heisenberg 연산 꼴이고, 둘째 항이 추가 위상입니다.
@@ -204,10 +193,7 @@ $$
 **④ 적분 순서 교환.** $$(\tau_2,\nu_2)$$에 대한 적분을 안쪽으로 옮기면
 
 $$
-\begin{aligned}
-r(t) = \iint\; & \underbrace{\left[\iint h_2(\tau_2,\nu_2)\, h_1(\tau-\tau_2,\nu-\nu_2)\, e^{j2\pi\nu_2(\tau-\tau_2)}\, d\tau_2 d\nu_2\right]}_{(h_2\,\natural\,h_1)(\tau,\nu)} \\
-& \times e^{j2\pi\nu(t-\tau)}\, s(t-\tau)\; d\tau\, d\nu ,
-\end{aligned}
+r(t) = \iint \underbrace{\left[\iint h_2(\tau_2,\nu_2)\, h_1(\tau-\tau_2,\nu-\nu_2)\, e^{j2\pi\nu_2(\tau-\tau_2)}\, d\tau_2 d\nu_2\right]}_{(h_2\,\natural\,h_1)(\tau,\nu)} e^{j2\pi\nu(t-\tau)}\, s(t-\tau)\; d\tau\, d\nu ,
 $$
 
 이므로 $$r=\Pi_{h_2\natural h_1}(s)$$가 됩니다. $$\blacksquare$$
@@ -370,10 +356,7 @@ $$
 TF 격자 $$(t,f)=(nT,m\Delta f)$$에서 샘플링하고, 경로가 DD 격자점 $$(\tau,\nu)=(k\Delta\tau,\,l\Delta\nu)$$에 있으면
 
 $$
-\begin{aligned}
-H[n,m] &= h\, e^{-j2\pi\nu\tau}\, e^{\,j2\pi\frac{nl}{N}}\, e^{-j2\pi\frac{mk}{M}} \\
-&= h\, e^{-j2\pi\nu\tau}\; b_{k,l}[n,m]
-\end{aligned}
+H[n,m] = h\, e^{-j2\pi\nu\tau}\, e^{\,j2\pi\frac{nl}{N}}\, e^{-j2\pi\frac{mk}{M}} = h\, e^{-j2\pi\nu\tau}\; b_{k,l}[n,m]
 $$
 
 입니다. 즉 **DD 격자점 $$(k,l)$$에 있는 경로의 TF 채널은 SFFT basis $$b_{k,l}$$ 그 자체**입니다.
@@ -406,10 +389,7 @@ $$h_i' = h_i e^{-j2\pi\nu_i\tau_i}$$이고, $$(\cdot)_M$$은 modulo $$M$$입니�
 window와 실제 pulse를 고려하면 송신 $$x$$와 복조 $$\hat{y}$$의 관계는
 
 $$
-\begin{aligned}
-\hat{y}[k,l] = \frac{1}{NM}\sum_{k'=0}^{M-1}\sum_{l'=0}^{N-1}\; & x[k',l'] \\
-& \times h_w\!\left(\frac{k-k'}{M\Delta f},\, \frac{l-l'}{NT}\right) + v[k,l]
-\end{aligned}
+\hat{y}[k,l] = \frac{1}{NM}\sum_{k'=0}^{M-1}\sum_{l'=0}^{N-1} x[k',l']\, h_w\!\left(\frac{k-k'}{M\Delta f}, \frac{l-l'}{NT}\right) + v[k,l]
 $$
 
 이고, $$h_w$$는 채널과 window의 periodic convolution입니다.
