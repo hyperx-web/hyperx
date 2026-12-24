@@ -21,6 +21,44 @@ for root,ds,fs in os.walk(src):
         if not open(full,encoding='utf-8').read().startswith('---'):
             rel=os.path.relpath(full,src); os.makedirs(os.path.dirname(os.path.join(out,rel)),exist_ok=True); shutil.copy(full,os.path.join(out,rel)); continue
         files.append(full)
+# ---- collections (HyperLinks): markdown + kramdown-style $$math$$ ----
+import markdown as _md
+def kmath(text):
+    keep=[]
+    def stash(m):
+        body=m.group(1).strip(); disp=m.group(0).startswith('\n')
+        keep.append(('\\['+body+'\\]') if disp else ('\\('+body+'\\)'))
+        return ('\n\n' if disp else '')+'@@M%d@@'%(len(keep)-1)+('\n\n' if disp else '')
+    text=re.sub(r'\n\$\$\n(.+?)\n\$\$(?=\n)',stash,text,flags=re.S)
+    text=re.sub(r'\$\$(.+?)\$\$',stash,text,flags=re.S)
+    html=_md.markdown(text,extensions=['tables','fenced_code'])
+    return re.sub(r'@@M(\d+)@@',lambda m:keep[int(m.group(1))],html)
+def layout_src(name):
+    t=open(f'{src}/_layouts/{name}.html',encoding='utf-8').read()
+    m=re.match(r'---\n(.*?)\n---\n(.*)',t,re.S)
+    return (yaml.safe_load(m.group(1)) or {},m.group(2)) if m else ({},t)
+coll_docs={}
+for cname,cfg_c in (cfg.get('collections') or {}).items():
+    docs=[]
+    d=f'{src}/_{cname}'
+    if not os.path.isdir(d): continue
+    defaults={}
+    for df in cfg.get('defaults',[]):
+        if df.get('scope',{}).get('type')==cname: defaults.update(df.get('values',{}))
+    for f in sorted(os.listdir(d)):
+        if not f.endswith('.md') or f.upper()=='README.MD': continue
+        meta,body=fm(f'{d}/{f}'); meta=dict(defaults,**meta)
+        meta['url']=cfg_c.get('permalink','/%s/:name/'%cname).replace(':name',f[:-3])
+        meta['_body']=body; docs.append(meta)
+    site[cname]=docs; coll_docs[cname]=docs
+for cname,docs in coll_docs.items():
+    for meta in docs:
+        inner=kmath(env.from_string(meta['_body']).render(site=site,page=meta))
+        lm,lsrc=layout_src(meta['layout'])
+        content=env.from_string(lsrc).render(site=site,page=meta,content=inner)
+        html=env.from_string(layout).render(site=site,page=meta,content=content)
+        dd=out+meta['url']; os.makedirs(dd,exist_ok=True)
+        open(dd+'index.html','w',encoding='utf-8').write(html); print('built',meta['url'])
 for f in files:
     meta,body=fm(f)
     url=meta.get('permalink','/'); meta['url']=url

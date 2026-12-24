@@ -1,0 +1,41 @@
+---
+layout: default
+---
+{% assign author = nil %}{% for m in site.data.members.current %}{% if m.name == page.author %}{% assign author = m %}{% endif %}{% endfor %}
+<section class="section">
+  <div class="container hl-wrap">
+    <aside class="hl-side">
+      <div class="hl-meta">
+        <p class="hl-label">Author</p>
+        {% if author %}
+        <a class="hl-author" href="{{ '/members/' | relative_url }}#{{ author.name | slugify }}">
+          <img src="{{ '/assets/img/members/' | relative_url }}{{ author.photo }}" alt="{{ author.name }}">
+          <span><b>{{ author.name }}</b><small>{{ author.role }}</small></span>
+        </a>
+        {% else %}<p class="hl-author-text">{{ page.author | default: "HyperX Lab" }}</p>{% endif %}
+        {% if page.updated %}<p class="hl-label">Last updated</p><p>{{ page.updated | date: "%B %d, %Y" }}</p>{% endif %}
+        {% if page.tags %}<p class="hl-label">Tags</p><div class="tags">{% for t in page.tags %}<span>{{ t }}</span>{% endfor %}</div>{% endif %}
+      </div>
+      <nav class="hl-toc" aria-label="Contents"><p class="hl-label">Contents</p><ol></ol></nav>
+    </aside>
+    <article class="hl-body prose">
+      {% if page.summary %}<p class="hl-summary">{{ page.summary }}</p>{% endif %}
+      {{ content }}
+      <p class="hl-cite muted small">Cite as: {{ page.author | default: "HyperX Lab" }}, "{{ page.title }}," <i>HyperLinks</i>, HyperX Lab, Soongsil University, {{ page.updated | date: "%Y" }}. {{ site.url }}{{ page.url }}</p>
+      <a class="tool-open" href="{{ '/hyperlinks/' | relative_url }}">← All HyperLinks</a>
+    </article>
+  </div>
+</section>
+<script>
+(function(){
+  var body=document.querySelector('.hl-body'), ol=document.querySelector('.hl-toc ol');
+  var hs=body.querySelectorAll('h2, h3');
+  if(!hs.length){document.querySelector('.hl-toc').style.display='none';return;}
+  hs.forEach(function(h,i){
+    if(!h.id) h.id='sec-'+(i+1);
+    var li=document.createElement('li'); li.className=h.tagName.toLowerCase();
+    var a=document.createElement('a'); a.href='#'+h.id; a.textContent=h.textContent;
+    li.appendChild(a); ol.appendChild(li);
+  });
+})();
+</script>

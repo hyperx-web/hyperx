@@ -19,7 +19,19 @@ nav:
   - { title: Publications, url: /publications/ }
   - { title: Projects, url: /projects/ }
   - { title: Lectures, url: /lectures/ }
+  - { title: HyperLinks, url: /hyperlinks/ }
   - { title: Gallery, url: /gallery/ }
 
 markdown: kramdown
+kramdown:
+  math_engine: mathjax
+
+# HyperLinks: 학생이 저자로 쓰는 기술 해설 글 (_hyperlinks/*.md)
+collections:
+  hyperlinks:
+    output: true
+    permalink: /hyperlinks/:name/
+defaults:
+  - scope: { path: "", type: hyperlinks }
+    values: { layout: hyperlink, slug: hyperlinks, eyebrow: HyperLinks, math: true }
 exclude: [README.md, CLAUDE.md, LICENSE, Gemfile, Gemfile.lock, tools]

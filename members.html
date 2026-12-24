@@ -49,6 +49,8 @@ eyebrow: Who's in HyperX?
               {% if mine != "" %}<h4>{{ head }}</h4><ul>{{ mine }}</ul>{% endif %}
             {% endfor %}
             {% if p.awards %}{% assign count = count | plus: 1 %}<h4>Awards</h4><ul>{% for a in p.awards %}<li><b>{{ a.title }}</b><span class="pub-venue">{{ a.event }}, {{ a.date }}</span></li>{% endfor %}</ul>{% endif %}
+            {% assign hls = site.hyperlinks | where: "author", p.name %}
+            {% if hls.size > 0 %}{% assign count = count | plus: 1 %}<h4>HyperLinks</h4><ul>{% for d in hls %}<li><a class="hl-link" href="{{ d.url | relative_url }}"><b>{{ d.title }}</b></a></li>{% endfor %}</ul>{% endif %}
             {% if count == 0 %}<p class="muted">To be updated</p>{% endif %}
           {% endif %}
         </div>

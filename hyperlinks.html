@@ -1,0 +1,54 @@
+---
+layout: default
+title: HyperLinks
+slug: hyperlinks
+permalink: /hyperlinks/
+eyebrow: Knowledge Base
+lead: "In-depth technical notes written by HyperX members: one topic, studied deeply, linked together."
+---
+{% assign docs = site.hyperlinks | sort: "title" %}
+<section class="section">
+  <div class="container">
+    <div class="hl-toolbar reveal">
+      <input class="hl-search" type="search" placeholder="Search topics, authors, tags…" aria-label="Search HyperLinks">
+      <div class="filters hl-tags">
+        <button class="filter active" data-tag="all">All</button>
+        {% assign alltags = "" %}{% for d in docs %}{% for t in d.tags %}{% assign alltags = alltags | append: t | append: "|" %}{% endfor %}{% endfor %}
+        {% assign alltags = alltags | split: "|" | uniq | sort %}
+        {% for t in alltags %}{% if t != "" %}<button class="filter" data-tag="{{ t }}">{{ t }}</button>{% endif %}{% endfor %}
+      </div>
+    </div>
+    <div class="hl-grid">
+      {% for d in docs %}
+      {% assign author = nil %}{% for m in site.data.members.current %}{% if m.name == d.author %}{% assign author = m %}{% endif %}{% endfor %}
+      <a class="hl-card reveal" href="{{ d.url | relative_url }}" data-tags="{{ d.tags | join: '|' }}" data-text="{{ d.title }} {{ d.summary }} {{ d.author }} {{ d.tags | join: ' ' }}">
+        <h3>{{ d.title }}</h3>
+        {% if d.summary %}<p class="muted">{{ d.summary }}</p>{% endif %}
+        <div class="tags">{% for t in d.tags %}<span>{{ t }}</span>{% endfor %}</div>
+        <p class="hl-card-foot">{% if author %}<img src="{{ '/assets/img/members/' | relative_url }}{{ author.photo }}" alt="">{% endif %}<span>{{ d.author | default: "HyperX Lab" }}</span>{% if d.updated %}<span class="muted"> · {{ d.updated | date: "%b %Y" }}</span>{% endif %}</p>
+      </a>
+      {% endfor %}
+    </div>
+    <p class="hl-empty muted" hidden>No matching articles.</p>
+  </div>
+</section>
+<script>
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('.hl-card')), q=document.querySelector('.hl-search'), tag='all';
+  function apply(){
+    var s=q.value.trim().toLowerCase(), n=0;
+    cards.forEach(function(c){
+      var ok=(tag==='all'||c.dataset.tags.split('|').indexOf(tag)>=0)&&(!s||c.dataset.text.toLowerCase().indexOf(s)>=0);
+      c.style.display=ok?'':'none'; if(ok)n++;
+    });
+    document.querySelector('.hl-empty').hidden=n>0;
+  }
+  q.addEventListener('input',apply);
+  document.querySelectorAll('.hl-tags .filter').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.hl-tags .filter').forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active'); tag=b.dataset.tag; apply();
+    });
+  });
+})();
+</script>
