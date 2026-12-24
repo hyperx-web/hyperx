@@ -156,13 +156,13 @@ OTFS 시스템에서는 Heisenberg 연산이 **두 번 연속** 일어납니다.
 Heisenberg 변환에서는 이것이 **twisted convolution**으로 확장됩니다.
 
 $$
-\Pi_{h_2}\big(\Pi_{h_1}(s)\big) = \Pi_{h_2 \,\natural\, h_1}(s)
+\Pi_{h_2}\big(\Pi_{h_1}(s)\big) = \Pi_{h_2  \ast_\sigma  h_1}(s)
 $$
 
-여기서 두 함수의 twisted convolution $$\natural$$은 다음과 같습니다.
+여기서 두 함수의 twisted convolution $$\ast_\sigma $$은 다음과 같습니다.
 
 $$
-(h_2 \,\natural\, h_1)(\tau,\nu) = \iint h_2(\tau',\nu')\, h_1(\tau-\tau',\nu-\nu')\, e^{j2\pi\nu'(\tau-\tau')}\, d\tau'\, d\nu'
+(h_2  \ast_\sigma  h_1)(\tau,\nu) = \iint h_2(\tau',\nu')\, h_1(\tau-\tau',\nu-\nu')\, e^{j2\pi\nu'(\tau-\tau')}\, d\tau'\, d\nu'
 $$
 
 일반 2-D 합성곱에 위상 $$e^{j2\pi\nu'(\tau-\tau')}$$이 더해진 꼴이며,
@@ -193,12 +193,12 @@ $$
 **④ 적분 순서 교환.** $$(\tau_2,\nu_2)$$에 대한 적분을 안쪽으로 옮기면
 
 $$
-r(t) = \iint \underbrace{\left[\iint h_2(\tau_2,\nu_2)\, h_1(\tau-\tau_2,\nu-\nu_2)\, e^{j2\pi\nu_2(\tau-\tau_2)}\, d\tau_2 d\nu_2\right]}_{(h_2\,\natural\,h_1)(\tau,\nu)} e^{j2\pi\nu(t-\tau)}\, s(t-\tau)\; d\tau\, d\nu ,
+r(t) = \iint \underbrace{\left[\iint h_2(\tau_2,\nu_2)\, h_1(\tau-\tau_2,\nu-\nu_2)\, e^{j2\pi\nu_2(\tau-\tau_2)}\, d\tau_2 d\nu_2\right]}_{(h_2 \ast_\sigma h_1)(\tau,\nu)} e^{j2\pi\nu(t-\tau)}\, s(t-\tau)\; d\tau\, d\nu ,
 $$
 
-이므로 $$r=\Pi_{h_2\natural h_1}(s)$$가 됩니다. $$\blacksquare$$
+이므로 $$r=\Pi_{h_2\ast_\sigma  h_1}(s)$$가 됩니다. $$\blacksquare$$
 
-**의미:** "변조(파라미터 $$X$$) → 채널(파라미터 $$h$$)"의 직렬 연결은 파라미터 $$h\natural X$$를 갖는 **하나의 Heisenberg 연산**으로 볼 수 있습니다.
+**의미:** "변조(파라미터 $$X$$) → 채널(파라미터 $$h$$)"의 직렬 연결은 파라미터 $$h\ast_\sigma  X$$를 갖는 **하나의 Heisenberg 연산**으로 볼 수 있습니다.
 수신기가 이 합성 파라미터만 잘 읽어 내면 되므로 해석이 단순해집니다.
 
 ## 5. 시간-주파수(TF) 변조
