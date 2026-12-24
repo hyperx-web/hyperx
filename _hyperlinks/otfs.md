@@ -86,11 +86,16 @@ $$
 경로들을 함수 하나로 모아 쓰면 다음과 같습니다.
 
 $$
-\begin{aligned}
-r(t) &= \iint h(\tau,\nu)\, e^{j2\pi\nu(t-\tau)}\, s(t-\tau)\, d\tau\, d\nu + w(t), \\
-h(\tau,\nu) &= \sum_{i=1}^{P} h_i\, \delta(\tau-\tau_i)\, \delta(\nu-\nu_i).
-\end{aligned}
+r(t) = \iint h(\tau,\nu)\, e^{j2\pi\nu(t-\tau)}\, s(t-\tau)\, d\tau\, d\nu + w(t)
 $$
+
+여기서 $$h(\tau,\nu)$$는 지연-도플러 평면에서 각 경로의 이득을 나타내는 **DD 확산 함수(spreading function)**로, 다음과 같습니다.
+
+$$
+h(\tau,\nu) = \sum_{i=1}^{P} h_i\, \delta(\tau-\tau_i)\, \delta(\nu-\nu_i)
+$$
+
+즉 경로 $$i$$는 DD 평면의 한 점 $$(\tau_i,\nu_i)$$에 크기 $$h_i$$인 임펄스로 나타납니다.
 
 ### 3.2 두 가지 표기
 
@@ -417,13 +422,14 @@ $$
 DD 영역 벡터 $$\mathbf{x}=\operatorname{vec}(x[k,l])$$를 쓰면 전체 시스템은
 
 $$
-\begin{aligned}
-\mathbf{y} &= \mathbf{H}_{\mathrm{DD}}\,\mathbf{x} + \mathbf{v}, \\
-\mathbf{H}_{\mathrm{DD}} &= (\mathbf{F}_N\otimes\mathbf{I}_M)\,\mathbf{H}\,(\mathbf{F}_N^{H}\otimes\mathbf{I}_M)
-\end{aligned}
+\mathbf{y} = \mathbf{H}_{\mathrm{DD}}\,\mathbf{x} + \mathbf{v}
 $$
 
-이고, $$\mathbf{H}=\sum_i h_i\boldsymbol{\Delta}^{l_i+\kappa_i}\boldsymbol{\Pi}^{k_i}$$입니다.
+이고, 여기서 $$\mathbf{H}_{\mathrm{DD}}$$는 시간 영역 채널 행렬 $$\mathbf{H}=\sum_i h_i\boldsymbol{\Delta}^{l_i+\kappa_i}\boldsymbol{\Pi}^{k_i}$$를 DD 영역으로 옮긴 **유효 채널 행렬**로, 다음과 같습니다.
+
+$$
+\mathbf{H}_{\mathrm{DD}} = (\mathbf{F}_N\otimes\mathbf{I}_M)\,\mathbf{H}\,(\mathbf{F}_N^{H}\otimes\mathbf{I}_M)
+$$
 $$\mathbf{H}_{\mathrm{DD}}$$는 행마다 0이 아닌 원소가 몇 개뿐인 **sparse 행렬**입니다.
 
 ## 10. 검출과 채널 추정
