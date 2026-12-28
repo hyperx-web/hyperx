@@ -240,7 +240,7 @@ p { margin: 0 0 .8em; }
 .member-pubs ul { list-style: none; margin: 0 0 1.2rem; padding: 0; }
 .member-pubs h4 + ul { margin-top: -.3rem; }
 .member-pubs ul + h4 { margin-top: .4rem; }
-.member-pubs li { padding: 7px 0; border-bottom: 1px dashed var(--border); font-size: .9rem; display: flex; flex-direction: column; gap: 1px; }
+.member-pubs li { padding: 4px 0; font-size: .9rem; display: flex; flex-direction: column; gap: 0; line-height: 1.35; }
 .member-pubs li:last-child { border: 0; }
 .member-pubs li .muted { font-size: .82rem; font-style: italic; }
 .pub-kind { align-self: flex-start; font-size: .65rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding: .1em .5em; border-radius: 5px; margin-bottom: 2px; }
