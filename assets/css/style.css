@@ -207,20 +207,20 @@ p { margin: 0 0 .8em; }
 .prof-title { font-size: .95rem; }
 .contact-list { list-style: none; padding: 0; margin: 0 0 1.4rem; font-size: .92rem; color: var(--muted); }
 .timeline { list-style: none; margin: 0; padding: 0; }
-.timeline li { display: grid; grid-template-columns: 150px 1fr; gap: 20px; padding: 4px 0; line-height: 1.4; border-bottom: 1px dashed var(--border); }
+.timeline li { display: grid; grid-template-columns: 150px 1fr; gap: 20px; padding: 1px 0; line-height: 1.3; border-bottom: 1px dashed var(--border); }
 .timeline li:last-child { border: 0; }
 .timeline p { margin: 0; }
 .tl-year { font-family: var(--display); font-weight: 600; color: #fff; }
 .award-list { list-style: none; margin: 0; padding: 0; }
-.award-list li { padding: 3px 0; line-height: 1.4; border-bottom: 1px dashed var(--border); }
+.award-list li { padding: 1px 0; line-height: 1.3; border-bottom: 1px dashed var(--border); }
 .award-list li:last-child { border: 0; }
 .acc-group { border-bottom: 1px solid var(--border); }
 .acc-group:last-child { border: 0; }
-.acc-group h4 { padding: 6px 0 0; margin: 0 0 3px; font-size: 1rem; font-weight: 600; }
-.acc ul { margin: 0 0 6px; line-height: 1.4; padding-left: 1.2em; color: var(--muted); }
+.acc-group h4 { padding: 4px 0 0; margin: 0 0 1px; font-size: 1rem; font-weight: 600; }
+.acc ul { margin: 0 0 6px; line-height: 1.3; padding-left: 1.2em; color: var(--muted); }
 .acc li { padding: 0; }
 .talk-list { list-style: none; margin: 0; padding: 0; }
-.talk-list li { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 4px 0; line-height: 1.4; border-bottom: 1px dashed var(--border); }
+.talk-list li { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 1px 0; line-height: 1.3; border-bottom: 1px dashed var(--border); }
 .talk-list li:last-child { border: 0; }
 .talk-list time { color: var(--accent); font-weight: 600; font-size: .85rem; }
 .talk-list p { margin: 0; font-size: .9rem; }
