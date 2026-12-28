@@ -151,7 +151,7 @@ p { margin: 0 0 .8em; }
 .section-head { margin-bottom: 2.5rem; }
 .block { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; }
 .block + .block { margin-top: 20px; }
-.block-title { font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0; color: var(--accent); margin-bottom: 1.2rem; }
+.block-title { font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0; color: var(--accent); margin-bottom: .8rem; }
 
 /* stats */
 .stats { position: relative; z-index: 3; margin-top: -70px; }
@@ -207,20 +207,20 @@ p { margin: 0 0 .8em; }
 .prof-title { font-size: .95rem; }
 .contact-list { list-style: none; padding: 0; margin: 0 0 1.4rem; font-size: .92rem; color: var(--muted); }
 .timeline { list-style: none; margin: 0; padding: 0; }
-.timeline li { display: grid; grid-template-columns: 150px 1fr; gap: 20px; padding: 8px 0; border-bottom: 1px dashed var(--border); }
+.timeline li { display: grid; grid-template-columns: 150px 1fr; gap: 20px; padding: 4px 0; line-height: 1.4; border-bottom: 1px dashed var(--border); }
 .timeline li:last-child { border: 0; }
 .timeline p { margin: 0; }
 .tl-year { font-family: var(--display); font-weight: 600; color: #fff; }
 .award-list { list-style: none; margin: 0; padding: 0; }
-.award-list li { padding: 6px 0; border-bottom: 1px dashed var(--border); }
+.award-list li { padding: 3px 0; line-height: 1.4; border-bottom: 1px dashed var(--border); }
 .award-list li:last-child { border: 0; }
 .acc-group { border-bottom: 1px solid var(--border); }
 .acc-group:last-child { border: 0; }
-.acc-group h4 { padding: 10px 0 2px; margin: 0 0 6px; font-size: 1rem; font-weight: 600; }
-.acc ul { margin: 0 0 10px; padding-left: 1.2em; color: var(--muted); }
-.acc li { padding: 1px 0; }
+.acc-group h4 { padding: 6px 0 0; margin: 0 0 3px; font-size: 1rem; font-weight: 600; }
+.acc ul { margin: 0 0 6px; line-height: 1.4; padding-left: 1.2em; color: var(--muted); }
+.acc li { padding: 0; }
 .talk-list { list-style: none; margin: 0; padding: 0; }
-.talk-list li { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 8px 0; border-bottom: 1px dashed var(--border); }
+.talk-list li { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 4px 0; line-height: 1.4; border-bottom: 1px dashed var(--border); }
 .talk-list li:last-child { border: 0; }
 .talk-list time { color: var(--accent); font-weight: 600; font-size: .85rem; }
 .talk-list p { margin: 0; font-size: .9rem; }
