@@ -1,6 +1,9 @@
 # 최신 소식 — 맨 위에 새 항목을 추가하세요.
 # type: paper | award | lab | member
 - date: "Dec. 2026"
+  type: member
+  text: '<strong>Tae-Woo Kim</strong>, <strong>Jun-Su Song</strong>, <strong>Eun-Bin Noh</strong>, <strong>Hyeon-Uk Bae</strong>, <strong>Ju-Hyeon Oh</strong>, <strong>Hyeon-Seo Yun</strong>, <strong>Junseok Lim</strong>, and <strong>Gi-Hyeon Jung</strong> joined HyperX as undergraduate researchers. Welcome aboard! 🎉'
+- date: "Dec. 2026"
   type: award
   text: '🏆 Our students won the <strong>Silver Prize</strong> (<strong>Junhyung Park</strong>, <strong>Sebin Uoo</strong>, <strong>Ji-Seok Lee</strong>) and the <strong>Bronze Prize</strong> (<strong>Ji-Seok Lee</strong>) at the <strong>IEEE Seoul Section Student Paper Contest</strong>. Congratulations! 🎉'
 - date: "Dec. 2026"

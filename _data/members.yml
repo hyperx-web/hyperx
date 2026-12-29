@@ -48,12 +48,65 @@ current:
       - { title: "Silver Prize", event: "IEEE Seoul Section Student Paper Contest (presenter)", date: "Dec. 2026" }
     photo: junhyung-park.jpg
     interests: [6G Non-Terrestrial Networks, Signal Processing]
+  - name: Tae-Woo Kim
+    role: Undergraduate Student
+    since: "2026.12."
+    email: wookimtae@soongsil.ac.kr
+    photo: tae-woo-kim.jpg
+    interests: [Wireless Communications, Satellite Communications]
+  - name: Jung-Seon Park
+    role: Undergraduate Student
+    since: "2025.12."
+    email: pha0310@soongsil.ac.kr
+    photo: jung-seon-park.jpg
+    interests: [V2X Communications, Satellite Communications]
+  - name: Jun-Su Song
+    role: Undergraduate Student
+    since: "2026.12."
+    email: sjsoo54@ssu.ac.kr
+    photo: jun-su-song.jpg
+    interests: [Wireless Communications, Satellite Communications]
+  - name: Eun-Bin Noh
+    role: Undergraduate Student
+    since: "2026.12."
+    email: eunbin0921@ssu.ac.kr
+    photo: eun-bin-noh.jpg
+    interests: [Wireless Communications, Satellite Communications]
+  - name: Hyeon-Uk Bae
+    role: Undergraduate Student
+    since: "2026.12."
+    email: copm03@ssu.ac.kr
+    photo: hyeon-uk-bae.jpg
+    interests: [Wireless Communications, Satellite Communications]
+  - name: Ju-Hyeon Oh
+    role: Undergraduate Student
+    since: "2026.12."
+    email: lyrical0126@ssu.ac.kr
+    photo: ju-hyeon-oh.jpg
+    interests: [Wireless Communications, Satellite Communications]
+  - name: Hyeon-Seo Yun
+    role: Undergraduate Student
+    since: "2026.12."
+    email: yhs1127@ssu.ac.kr
+    photo: hyeon-seo-yun.jpg
+    interests: [Wireless Communications, Digital Signal Processing]
+  - name: Junseok Lim
+    role: Undergraduate Student
+    since: "2026.12."
+    email: junslim@soongsil.ac.kr
+    photo: junseok-lim.jpg
+    interests: [Signal Processing, Satellite Communications]
+  - name: Gi-Hyeon Jung
+    role: Undergraduate Student
+    since: "2026.12."
+    email: zion4535@soongsil.ac.kr
+    photo: gi-hyeon-jung.jpg
+    interests: [Wireless Communications, Signal Processing]
 
 alumni_graduate: []   # 비어 있으면 "To be updated"로 표시
 
 alumni_undergraduate:
   - { name: So-Hyeon Choi, period: "2026.07. – 2026.08." }
-  - { name: Jung-Seon Park, period: "2025.12. – 2026.08." }
   - { name: Hyeon Chae Kim, period: "2025.12. – 2026.08." }
   - { name: Minseo Choi, period: "2025.12. – 2026.06." }
   - { name: Young-Jun Mo, period: "2026.03. – 2026.05." }
