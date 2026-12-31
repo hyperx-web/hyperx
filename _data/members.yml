@@ -10,6 +10,7 @@ current:
     role: Ph.D. Student
     since: "2026.07."
     email: lgg@soongsil.ac.kr
+    homepage: https://isthis2090.github.io/   # 개인 홈페이지 (이름 옆 X 아이콘 링크)
     photo: gun-goo-lee.jpg
     interests: [Wireless Communications, Satellite Communications]
   - name: Nam-Kun Kim

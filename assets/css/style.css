@@ -251,6 +251,9 @@ p { margin: 0 0 .8em; }
 .kind-patent { background: rgba(255,196,0,.13); color: #ffc93c; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
 .tags span { font-size: .88rem; padding: .2em .65em; border-radius: 6px; background: var(--surface-2); color: #c3cbe0; }
+.member-home { margin-left: .4em; color: var(--accent); }
+.member-home svg { width: .8em; height: .66em; fill: currentColor; vertical-align: baseline; }
+.member-home:hover { color: var(--text); }
 .member-mail { font-size: 1rem; color: var(--muted); white-space: nowrap; }
 .alumni-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .alumni-grid .block + .block { margin-top: 0; }
@@ -375,6 +378,8 @@ mark { background: rgba(76,201,240,.3); color: #fff; border-radius: 3px; }
   .lecture-grid { grid-template-columns: 1fr; }
   .gallery-grid { grid-template-columns: 1fr; }
   .member-row { grid-template-columns: 110px 1fr; gap: 16px; padding: 16px; }
+  .member-home { margin-left: .16em; }
+  .member-home svg { width: .6em; height: .5em; }
   .stat b { font-size: 2rem; }
 }
 
