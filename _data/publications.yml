@@ -33,13 +33,13 @@
     - authors: "J. Seo, H. Cho*, and D.-H. Jung*"
       title: "Reinforcement learning-based secure beamforming against satellite eavesdroppers"
       venue: "submitted to IEEE Transactions on Wireless Communications, June 2026"
-    - authors: "N.-K. Kim†, J.-S. Lee†, G.-G. Lee, and D.-H. Jung*"
-      title: "Joint rate and power allocation for secrecy in artificial noise-aided ambient IoT networks"
-      venue: "submitted to IEEE Communications Letters, Apr. 2026"
-      research: none   # Research 페이지 추천에서 제외
 - category: journal
   group: "Published"
   items:
+    - authors: "N.-K. Kim†, J.-S. Lee†, G.-G. Lee, and D.-H. Jung*"
+      title: "Joint rate and power allocation for secrecy in artificial noise-aided ambient IoT networks"
+      venue: "accepted to IEEE Communications Letters, Dec. 2026"
+      research: none   # Research 페이지 추천에서 제외
     - authors: "M. Lee†, D.-H. Jung†, S. Kim, H. Kim, and J. Choi"
       title: "System-level evaluation of LEO satellite communications under service-driven traffic dynamics"
       venue: "accepted to IEEE Network, Dec. 2026"

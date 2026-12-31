@@ -1,6 +1,9 @@
 # 최신 소식 — 맨 위에 새 항목을 추가하세요.
 # type: paper | award | lab | member
 - date: "Dec. 2026"
+  type: paper
+  text: 'Our paper "Joint rate and power allocation for secrecy in artificial noise-aided ambient IoT networks" has been accepted for publication in <em>IEEE Communications Letters</em>.'
+- date: "Dec. 2026"
   type: member
   text: '<strong>Tae-Woo Kim</strong>, <strong>Jun-Su Song</strong>, <strong>Eun-Bin Noh</strong>, <strong>Hyeon-Uk Bae</strong>, <strong>Ju-Hyeon Oh</strong>, <strong>Hyeon-Seo Yun</strong>, <strong>Junseok Lim</strong>, and <strong>Gi-Hyeon Jung</strong> joined HyperX as undergraduate researchers. Welcome aboard! 🎉'
 - date: "Dec. 2026"
